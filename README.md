@@ -29,7 +29,7 @@ Sebuah kalkulator berbasis GUI dengan antarmuka modern yang dikembangkan menggun
 
 3. Jalankan program:
    ```bash
-   python kalkulator.py
+   python kal.py
    ```
 
 ## Cara Penggunaan
